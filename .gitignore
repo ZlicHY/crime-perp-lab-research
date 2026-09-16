@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+# Vim's swap fallback sequence extends from .swp through .swa.
+*.sw[a-p]
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (runtime state, not code)
+data/**/*.db*
+data/binance_announcement_observer*.json
+data/*.lock
+data/*.log
+data/archive/
+data/PAUSE
+data/BTC_CIRCUIT
+data/DB_ERROR.log
+data/unsent_critical.jsonl
+
+# Test fixtures (real recordings)
+tests/fixtures/*.json
+!tests/fixtures/private/
+
+# Reports
+reports/
+
+# Secrets (keep checked-in templates available)
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+credentials.json

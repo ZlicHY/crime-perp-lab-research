@@ -1,0 +1,11 @@
+{
+  "symbol": "TESTUSDT",
+  "interval": "30m",
+  "source": "synthetic",
+  "bars": [
+    {"open": 10.0, "high": 10.2, "low": 9.8, "close": 10.1, "quote_volume": 80000.0},
+    {"open": 10.1, "high": 12.8, "low": 10.0, "close": 12.4, "quote_volume": 90000.0},
+    {"open": 12.4, "high": 13.4, "low": 12.0, "close": 13.0, "quote_volume": 95000.0},
+    {"open": 13.0, "high": 13.2, "low": 10.5, "close": 10.8, "quote_volume": 88000.0}
+  ]
+}

@@ -31,3 +31,7 @@ Each stage answers a narrower question:
 4. **Live:** intentionally outside this public research repository.
 
 Passing one stage does not authorize the next.
+
+The [dispatch boundary example](DISPATCH_BOUNDARY.md) is a separate synthetic
+SQLite experiment. It illustrates local admission and a cross-connection race;
+it does not extend the research pipeline into live trading.
